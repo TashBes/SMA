@@ -1,0 +1,2 @@
+# SMA
+seabed management areas
